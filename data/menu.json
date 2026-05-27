@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Firewood Margherita",
+    "category": "Pizza",
+    "price": 249,
+    "rating": 4.8,
+    "time": "25 min",
+    "featured": true,
+    "image": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?auto=format&fit=crop&w=900&q=80",
+    "description": "San Marzano tomato, fresh mozzarella, basil, and olive oil on a crisp crust.",
+    "tags": ["cheese", "classic", "veg"]
+  },
+  {
+    "id": 2,
+    "name": "Paneer Tikka Feast",
+    "category": "Pizza",
+    "price": 339,
+    "rating": 4.9,
+    "time": "30 min",
+    "featured": true,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80",
+    "description": "Smoky paneer, peppers, onions, molten cheese, and spicy makhani sauce.",
+    "tags": ["paneer", "spicy", "veg"]
+  },
+  {
+    "id": 3,
+    "name": "Crispy Veg Burger",
+    "category": "Burgers",
+    "price": 159,
+    "rating": 4.6,
+    "time": "18 min",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+    "description": "Crunchy vegetable patty, lettuce, tomato, onions, and house burger sauce.",
+    "tags": ["crispy", "quick", "veg"]
+  },
+  {
+    "id": 4,
+    "name": "Double Cheese Burger",
+    "category": "Burgers",
+    "price": 219,
+    "rating": 4.7,
+    "time": "22 min",
+    "featured": true,
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+    "description": "Stacked patties, cheddar, caramelized onions, pickles, and smoky mayo.",
+    "tags": ["cheese", "loaded", "popular"]
+  },
+  {
+    "id": 5,
+    "name": "Peri Peri Fries",
+    "category": "Sides",
+    "price": 119,
+    "rating": 4.5,
+    "time": "15 min",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=80",
+    "description": "Golden fries tossed with peri peri spice and served with creamy dip.",
+    "tags": ["fries", "spicy", "snack"]
+  },
+  {
+    "id": 6,
+    "name": "Loaded Nachos",
+    "category": "Sides",
+    "price": 179,
+    "rating": 4.4,
+    "time": "16 min",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=900&q=80",
+    "description": "Crisp tortilla chips layered with salsa, beans, jalapenos, and cheese sauce.",
+    "tags": ["nachos", "cheese", "shareable"]
+  },
+  {
+    "id": 7,
+    "name": "Iced Caramel Coffee",
+    "category": "Drinks",
+    "price": 139,
+    "rating": 4.8,
+    "time": "10 min",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+    "description": "Cold coffee blended with caramel, milk, espresso, and a silky foam top.",
+    "tags": ["coffee", "cold", "sweet"]
+  },
+  {
+    "id": 8,
+    "name": "Mango Mint Cooler",
+    "category": "Drinks",
+    "price": 109,
+    "rating": 4.6,
+    "time": "8 min",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=900&q=80",
+    "description": "Fresh mango, lime, mint, and soda served chilled over ice.",
+    "tags": ["mango", "mocktail", "refreshing"]
+  },
+  {
+    "id": 9,
+    "name": "Chocolate Lava Brownie",
+    "category": "Desserts",
+    "price": 149,
+    "rating": 4.9,
+    "time": "12 min",
+    "featured": true,
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80",
+    "description": "Warm brownie with a molten chocolate center and vanilla cream.",
+    "tags": ["chocolate", "brownie", "sweet"]
+  },
+  {
+    "id": 10,
+    "name": "Berry Cheesecake Cup",
+    "category": "Desserts",
+    "price": 169,
+    "rating": 4.7,
+    "time": "10 min",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80",
+    "description": "Creamy cheesecake, biscuit crumble, and mixed berry compote in a cup.",
+    "tags": ["cheesecake", "berry", "sweet"]
+  }
+]
